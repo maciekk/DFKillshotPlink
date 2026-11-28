@@ -1,0 +1,19 @@
+# Build outputs and legacy compiled copies
+bin/
+obj/
+dist/
+__pycache__/
+*.dll
+*.pdb
+*.orig
+
+# IDE / editor
+.vscode/
+.idea/
+*.user
+*.rsuser
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
